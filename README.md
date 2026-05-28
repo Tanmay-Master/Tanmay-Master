@@ -103,8 +103,6 @@ Motto      : "Turn caffeine into code, bugs into features!"
 
 ---
 
----
-
 ## 🛠️ Tech Stack
 
 <div align="center">
