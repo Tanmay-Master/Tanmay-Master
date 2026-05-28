@@ -87,7 +87,7 @@ Motto      : "Turn caffeine into code, bugs into features!"
 <td><b>M.Sc. Computer Science</b></td>
 <td>Abasaheb Garware College, Pune</td>
 <td>SPPU</td>
-<td>🟢 In Progress</td>
+<td>✅ Completed</td>
 </tr>
 <tr>
 <td><b>B.Sc. Computer Science</b></td>
@@ -102,21 +102,6 @@ Motto      : "Turn caffeine into code, bugs into features!"
 > 🧠 *Strong grounding in **classical algorithms** and **contemporary ML** — bridging theory with real-world engineering.*
 
 ---
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| 🏗️ Project | 📝 Description | 🔧 Stack | 🔗 Link |
-|:---|:---|:---|:---:|
-| **🤖 AI Agent Platform** | Autonomous multi-agent workflows with LLM backends | Python, FastAPI, React | [→ Repo](#) |
-| **🌐 Full Stack SaaS** | End-to-end SaaS starter with auth, payments & dashboard | Next.js, Supabase, Vercel | [→ Repo](#) |
-| **📊 ML Pipeline** | Data ingestion → model training → prediction API | Python, FastAPI, Supabase | [→ Repo](#) |
-| **💬 Chat Application** | Real-time chat with AI assistance & file sharing | React, Node.js, Firebase | [→ Repo](#) |
-
-> 💡 *Replace placeholder links with your actual project repos!*
-
-</div>
 
 ---
 
